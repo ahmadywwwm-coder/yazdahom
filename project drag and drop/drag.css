@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  direction: rtl;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.list .list-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: .5rem 1rem;
+  height: 8rem;
+  border: 1px solid black;
+  border-radius: .5rem;
+}
+
+.list .list-item-head span {
+  font-size: 2rem;
+  text-align: center;
+  border-left: 1px solid;
+  padding: 2rem;
+}
+
+.list .list-content {
+  margin-right: 2rem;
+}
+
+.list .list-content span {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.list .list-content p {
+  padding: .4rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.676);
+}
+
+.list-item.dragel {
+  opacity: .4;
+}
+.list-item.Dragenter {
+ background-color: rgb(216 9 255 / 17%);
+}
+.list-item.drag {
+  border-top: 2px solid blue;
+ 
+}

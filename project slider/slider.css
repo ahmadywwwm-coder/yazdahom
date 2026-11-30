@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  direction: rtl;
+  min-height: 100vh;
+  display: flex;
+  background-color: #1e1e2e;
+  align-items: center;
+  flex-direction: column;
+}
+.dor {
+  position: absolute;
+  top: 4rem;
+  left: 50%;
+  z-index: 999999;
+  box-shadow: 0 20px 5px #0005;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #60ed 15%,
+    #2563ed 45%,
+    #0f172a 100%
+  );
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  transition: transform 1s ease-in;
+}
+
+@keyframes root {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.dor:hover {
+  animation: root 3s linear infinite;
+  transform: scale(1.2);
+}
+.sliders {
+  position: relative;
+  border-radius: 1rem;
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  max-width: 1250px;
+  margin: auto !important;
+}
+.slider {
+  width: 100%;
+  height: 20rem;
+  display: none;
+  transition: transform 0.5s ease;
+}
+.secend-slider {
+  position: absolute;
+  left: 1rem;
+  top: 0.5rem;
+  z-index: 2;
+  font-size: 1.2rem;
+  font-weight: 700;
+  background-color: #eeeeee63;
+  padding: 0 0.3rem;
+  border-radius: 2rem;
+  color: rgb(5, 3, 3);
+}
+img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+.text {
+  position: absolute;
+  right: 46.5%;
+  bottom: 12%;
+  width: 6rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  background-color: #eeeeee0e;
+  display: flex;
+  justify-content: center;
+  user-select: none;
+  border-radius: 2rem;
+  background-color: rgba(15, 23, 42, 0.7);
+  color: #ffffff;
+}
+
+.active {
+  display: block;
+  background-color: #60a5fa !important;
+}
+
+.anime {
+  display: block;
+  animation: slideIn 500ms ease-out ;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.next,
+.prev {
+  z-index: 3;
+  width: 30px;
+  height: 30px;
+  background-color: #eeeeee6a;
+  position: absolute;
+  top: 50%;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 0 1rem;
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.next {
+  left: 2px !important;
+}
+
+.dots {
+  position: absolute;
+  left: 47%;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  border-radius: 999px;
+  height: 20px;
+  gap: 5px;
+  transform: rotate(180deg);
+  background-color: rgba(15, 23, 42, 0.7);
+  z-index: 30;
+  user-select: none;
+}
+.dots .dot {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.65);
+  border-radius: 50%;
+}

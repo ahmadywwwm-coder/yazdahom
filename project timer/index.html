@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ptoject crated timer</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="input-sarch">
+        <input type="search" placeholder="جوستجو" class="input" />
+        <button class="button">شروع</button>
+        <div class="errmessage">
+          <span>لطفا زمان رو به درست وارد کنید.</span>
+        </div>
+      </div>
+      <div class="select-wrap">
+        <select class="listModleTime" aria-hidden="true" tabindex="-1">
+          <option value="shomarnde">شمارش رو به جلو</option>
+          <option value="shomarshMachos">شمارش معکوس</option>
+        </select>
+        <button class="select-button" type="button" aria-expanded="false">شمارش رو به جلو</button>
+        <div class="select-options" hidden>
+          <button class="select-option is-selected" type="button" data-value="shomarnde">شمارش رو به جلو</button>
+          <button class="select-option" type="button" data-value="shomarshMachos">شمارش معکوس</button>
+        </div>
+      </div>
+      <div class="timing">
+        <div class="timers">
+          <span class="number">250</span>
+        </div>
+      </div>
+      <div class="message">
+        <span class="loading" id="lod">درحال اجرا...</span>
+        <span class="success">شمارنده با موفقیت به پایان رسید</span>
+      </div>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
